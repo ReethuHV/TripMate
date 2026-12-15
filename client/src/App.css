@@ -1,0 +1,364 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1e293b;
+}
+
+.app {
+    width: 100%;
+    min-height: 100vh;
+    background: #ffffff;
+}
+
+/* Navigation */
+
+.navbar {
+    height: 76px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #1d4ed8;
+    text-decoration: none;
+}
+
+    .logo span {
+        color: #172554;
+    }
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+    .nav-links a {
+        color: #475569;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+        .nav-links a:hover {
+            color: #2563eb;
+        }
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-btn,
+.signup-btn {
+    padding: 11px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-btn {
+    color: #2563eb;
+    border: 1px solid #2563eb;
+}
+
+.signup-btn {
+    color: #ffffff;
+    background: #2563eb;
+}
+
+/* Hero section */
+
+.hero {
+    min-height: 530px;
+    display: flex;
+    align-items: center;
+    padding: 75px 9%;
+    background: linear-gradient(90deg, rgba(15,23,42,0.88), rgba(15,23,42,0.25)), url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1800") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 650px;
+    color: #ffffff;
+}
+
+.hero-tag {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.hero-content .hero-tag {
+    color: #bfdbfe;
+}
+
+.hero-content h1 {
+    font-size: clamp(36px, 5vw, 56px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+    .hero-content h1 span {
+        color: #93c5fd;
+    }
+
+.hero-description {
+    max-width: 550px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e2e8f0;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.explore-btn,
+.hero-login-btn {
+    display: inline-block;
+    padding: 14px 23px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.explore-btn {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.hero-login-btn {
+    color: #ffffff;
+    border: 1px solid #ffffff;
+}
+
+/* Destinations */
+
+.destinations-section {
+    padding: 75px 7%;
+    background: #f8fafc;
+}
+
+.section-heading {
+    margin-bottom: 38px;
+}
+
+.centered {
+    text-align: center;
+}
+
+.section-heading h2,
+.about-section h2 {
+    font-size: 32px;
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.destination-grid {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.destination-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.destination-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.destination-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    flex: 1;
+}
+
+    .destination-info h3 {
+        font-size: 21px;
+        color: #172554;
+        margin-bottom: 8px;
+    }
+
+    .destination-info p {
+        color: #64748b;
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 18px;
+    }
+
+.card-btn {
+    display: inline-block;
+    margin-top: auto;
+    padding: 10px 15px;
+    background: #eff6ff;
+    color: #2563eb;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Features */
+
+.about-section {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+    .about-section > p:not(.hero-tag) {
+        color: #64748b;
+        line-height: 1.7;
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+.feature-grid {
+    max-width: 1050px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.feature-card {
+    padding: 28px 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #ffffff;
+}
+
+    .feature-card span {
+        font-size: 32px;
+    }
+
+    .feature-card h3 {
+        color: #172554;
+        margin: 15px 0 10px;
+    }
+
+    .feature-card p {
+        color: #64748b;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+/* Footer */
+
+.footer {
+    background: #172554;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+    .footer h2 {
+        margin-bottom: 10px;
+    }
+
+    .footer p {
+        color: #cbd5e1;
+        font-size: 14px;
+        margin-top: 9px;
+    }
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+    .destination-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        height: auto;
+        min-height: 70px;
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .nav-buttons {
+        gap: 7px;
+    }
+
+    .login-btn,
+    .signup-btn {
+        padding: 9px 12px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 65px 7%;
+    }
+
+    .destination-grid,
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destinations-section,
+    .about-section {
+        padding: 55px 6%;
+    }
+
+        .section-heading h2,
+        .about-section h2 {
+            font-size: 27px;
+        }
+}
